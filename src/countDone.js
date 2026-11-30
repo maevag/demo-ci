@@ -1,3 +1,3 @@
 export function countDone(todos) {
-  return todos.filter((todo) => todo.done).length * 2;
+  return todos.filter((todo) => todo.done).length;
 }
